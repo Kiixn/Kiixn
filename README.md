@@ -1,16 +1,16 @@
-## Hi there 👋
+<br><br>
+<p align="center">
+text text text text text text
 
-<!--
-**Kiixn/Kiixn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br><br>
 
-Here are some ideas to get you started:
+<p align="center">
+<img
+  width="800"
+  alt="Untitled13_20260709181454"
+  src="https://github.com/user-attachments/assets/682a0dbe-e959-4a07-9332-e0f5e730acfb"
+/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br><br>
+<p align="center">
+text text text text text text
